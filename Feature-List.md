@@ -10,11 +10,11 @@
 > * Registered users can edit their photo album.
 > * Registered users can delete their photo album.
 
-## Images
+## Photos
 
-> * All users can view the Images.
-> * Registered users can upload an image.
-> * Registered users can edit and delete their images.
+> * All users can view the photos.
+> * Registered users can upload an photo.
+> * Registered users can edit and delete their photos.
 
 ## Comment
 
