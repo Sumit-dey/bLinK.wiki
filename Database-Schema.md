@@ -8,7 +8,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| username | varchar| not null, unique|
+| userName | varchar| not null, unique|
 | email | string | not null, unique |
 | hashedPassword | string | not null  |
 | createdAt | datetime | not null |
@@ -18,7 +18,19 @@
 ## `Albums`
 | column name | data type | details |
 | --- | --- | --- |
+| id | integer | not null, primary key |
 | userId | integer | not null |
+| title | varchar | not null |
+
+
+## `Photos`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| albumId| integer | not null |
+| photoUrl | varchar | not null |
+| content | text |  |
+
 
 
 
