@@ -50,3 +50,13 @@ As a logged-in user, I want to add a photo to my photo album.
     - I can add a photo in a album or without any album.
     - I can edit or delete the photos.
 
+As a logged-out user, I want to view all the photos.
+-   **While on the splash page:**
+     - I can explore all the photos.
+
+## Comments
+
+As a logged-in user, I want to post a comment for a specific photo.
+-   **While on the photos page:**
+    - I can post a comment for a specific photo.
+
