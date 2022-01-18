@@ -22,16 +22,31 @@
 | userId | integer | not null |
 | title | varchar | not null |
 
+* `userId` references `Users` table
+
 
 ## `Photos`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+| userId | integer | not null |
 | albumId| integer | not null |
 | photoUrl | varchar | not null |
 | content | text |  |
 
+* `userId` references `Users` table
+* `albumId` references `Albums` table
 
+## `Comments`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| photoId| integer | not null |
+| comment| text | not null  |
+
+* `userId` references `Users` table
+* `photoId` references `Photos` table
 
 
 
