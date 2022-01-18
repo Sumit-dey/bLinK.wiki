@@ -13,3 +13,15 @@
 | hashedPassword | string | not null  |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+
+
+## `Albums`
+| column name | data type | details |
+| --- | --- | --- |
+| userId | integer | not null |
+
+
+
+
+
+
