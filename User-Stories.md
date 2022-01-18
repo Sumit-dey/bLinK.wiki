@@ -35,3 +35,18 @@ As a logged-in user, I want to log out via an easy to find log out button on the
 -   **While on any page of the site:**
     -   I can log out of my account and be redirected to a page displaying all images.
     -   So that I can easily log out to keep my information secure.
+
+## Photo Album
+
+As a logged-in user , I want to create an album.
+-  **While on the profile page of the site:**
+    -  I can create a photo album
+    -  I can edit or delete a photo album.
+
+## Photos
+
+As a logged-in user, I want to add a photo to my photo album.
+-   **While on any page of the site:**
+    - I can add a photo in a album or without any album.
+    - I can edit or delete the photos.
+
