@@ -22,8 +22,8 @@
 > * Registered users can edit and delete their comments.
 > * All users can see the comments.
 
-## Search
-> * All user can search for images based on the title of the images.
+## Tags
+> * Registered users can add tags to their photos.
 
 
 
