@@ -20,7 +20,7 @@
 
 > * Registered users can post a comment on any images.
 > * Registered users can edit and delete their comments.
-> * All users can see the comments.
+> * Registered can see the comments.
 
 ## Tags
 > * Registered users can add tags to their photos.
