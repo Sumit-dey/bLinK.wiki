@@ -12,7 +12,7 @@
 
 ## Photos
 
-> * All users can view the photos.
+> * Registered users can view the photos.
 > * Registered users can upload an photo.
 > * Registered users can edit and delete their photos.
 
